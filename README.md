@@ -31,4 +31,4 @@
 
 ## 5. 현업용 Streamlit 대시보드
 ![퍼널 및 월별 추이](images/dashboard_funnel.png)
-![A/B 테스트 시뮬레이터](images/dashboard_ab_calc.png)
+![A/B 테스트 시뮬레이터](images/dashboard_ab_calc_1.png)
