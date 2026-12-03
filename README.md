@@ -1,17 +1,5 @@
 # funnel_analysis
 
-funnel_analysis/
-├── README.md
-├── sql/
-│   └── funnel_analysis.sql      # Day 1~2: 통합 퍼널 뷰, 정합성 검증, 세그먼트 쿼리
-├── notebooks/
-│   └── stats_and_ab_test.ipynb  # Day 2~3: Z-test, 로지스틱 회귀, 표본 크기 산출
-├── app.py                       # Day 4: Streamlit 대시보드 및 A/B 테스트 계산기
-└── images/
-    ├── dashboard_funnel.png     # 캡처 1: KPI + 퍼널 + 월별 추이
-    └── dashboard_ab_calc.png    # 캡처 2: A/B 테스트 시뮬레이터
-
-
 > **한 줄 요약:** 5개 테이블(약 9만 명)의 웹/앱 로그를 SQL로 통합해 세그먼트 분석을 통해 이탈을 통계적으로 진단하고, 서비스 기획팀이 바로 실행할 수 있는 이원화 액션(장애 점검 + A/B 테스트)과 Streamlit 대시보드를 구현한 프로젝트입니다.
 
 ## 1. 비즈니스 문제 정의
